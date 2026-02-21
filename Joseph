@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You ❤️</title>
+<style>
+body{
+  margin:0;
+  padding:0;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  background:linear-gradient(to right,#ff758c,#ff7eb3);
+  font-family: 'Segoe UI', sans-serif;
+  text-align:center;
+  overflow:hidden;
+  color:white;
+}
+
+.container{
+  animation: fadeIn 3s ease-in-out;
+}
+
+.heart{
+  font-size:100px;
+  animation: beat 1s infinite;
+}
+
+@keyframes beat{
+  0%{transform:scale(1);}
+  50%{transform:scale(1.2);}
+  100%{transform:scale(1);}
+}
+
+h1{
+  font-size:28px;
+  margin-top:20px;
+}
+
+p{
+  font-size:18px;
+  max-width:300px;
+  margin:auto;
+}
+
+@keyframes fadeIn{
+  from{opacity:0;}
+  to{opacity:1;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <div class="heart">❤️</div>
+  <h1>For You My Love 💕</h1>
+  <p>
+    Kila nikikuangalia, moyo wangu unapata amani.  
+    Wewe ni zawadi ya pekee kwenye maisha yangu.  
+    Nakupenda zaidi ya maneno yanavyoweza kueleza. 💖
+  </p>
+</div>
+
+</body>
+</html>
